@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="top-menu" role="banner" aria-label="Menu principal">
+        <nav role="navigation" aria-label="Navigation principale">
+            <ul>
+                <li><a href="#home">Maison</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#work">Travail</a></li>
+                <li><a href="#cv">CV</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="hero" id="home" role="main">
+        <div class="hero-content">
+            <h1>Bienvenue sur mon portfolio</h1>
+            <p class="lead">Je suis un développeur web passionné, qui cree des expériences numériques magnifiques et fonctionnelles</p>
+
+            <a class="cta" href="#about">Apprenez-en plus sur moi</a>
+        </div>
+    </main>
+
+    <section class="aproposdemoi-section">
+        <h2>A propos de moi</h2>
+
+        <p class="description-aproposdemoi">
+            Bonjour ! Je suis Alex, développeur web passionné avec plus de 5 ans d'expérience dans la création de sites web responsifs et intuitifs. Ma passion ? Transformer des problèmes complexes en designs simples et esthétiques.
+
+Je suis spécialisé en développement front-end, mais j'ai également de l'expérience avec les technologies back-end. Je me forme et m'adapte constamment aux nouvelles technologies afin de rester à la pointe du développement web.
+
+Quand je ne suis pas en train de coder, vous me trouverez en randonnée, en train de lire des blogs techniques ou d'expérimenter de nouveaux frameworks et bibliothèques.
+        </p>
+        <img src="./images/WhatsApp Image 2025-11-20 at 01.41.50.jpeg" alt="cloud computing">
+    </section>
+
+    <section class="travail">
+        <h2>Mon Travail</h2>
+        <div class="separator"></div>
+            <div class="cards-container">
+                
+                <div class="card">
+                    <img src="./images/ordi.avif" alt="Projet 1">
+                    <div class="card-body">
+                        <h3>Plateforme de commerce électronique</h3>
+                        <p>Un site web e-commerce entièrement adaptatif avec filtrage des produits, fonctionnalité panier et paiement sécurisé.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./images/tel.avif" alt="Projet 2">
+                    <div class="card-body">
+                        <h3>Aplication de suivi de la condition physique</h3>
+                        <p>Application mobile pour le suivi des entraînements, de la nutrition et des progrès, avec visualisation des données.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <img src="./images/ordi2.avif" alt="Projet 3">
+                    <div class="card-body">
+                        <h3>Tableau de bord analytique</h3>
+                        <p>Un tableau de bord complet avec visualisation et reporting des données en temps réel.</p>
+                    </div>
+                </div>
+            
+            </div>
+    </section>
+
+    <section class="cv-section">
+        <h2>CV</h2>
+
+        <h3>Éducation</h3>
+        
+        <ul class="cv-list">
+            <li>Licence en sciences informatiques - Université de technologie (2015-2019)</li>
+            <li>Formation intensive en développement web - Code Academy (2020)</li>
+        </ul>
+
+   
+        <h3>Expérience professionnelle</h3>
+        <ul class="cv-list">
+            <li>Développeur frontend senior - Tech Solutions Inc. (2021-Présent)</li>
+            <li>Développeur web - Agence de créations numériques (2019-2021)</li>
+            <li>Développeur junior - Startup Innovations (2018-2019)</li>
+        </ul>
+
+
+        <table class="skills-table">
+            <tr>
+                <th>Compétence</th>
+                <th>Niveau</th>
+            </tr>
+            <tr>
+                <td>HTML / CSS</td>
+                <td>Expert</td>
+            </tr>
+            <tr>
+                <td>JavaScript</td>
+                <td>Expert</td>
+            </tr>
+            <tr>
+                <td>React</td>
+                <td>Avancé</td>
+            </tr>
+            <tr>
+                <td>Node.js</td>
+                <td>Intermédiaire</td>
+            </tr>
+            <tr>
+                <td>UI/UX Design</td>
+                <td>Intermédiaire</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Vidéo d'introduction</h2>
+
+        <video controls width="100%">
+            <source src="./images/ordi2.avif" type="video/mp4">
+
+            Votre navigateur ne supporte pas la lecture vidéo.
+        </video>
+
+        <p><em>Remarque : Ceci est un emplacement réservé pour une introduction vidéo.</em></p>
+    </section>
+
+    <hr>
+
+    <section>
+        <h2>Introduction audio</h2>
+
+        <audio controls>
+            <source src="chemin/vers/ton-audio.mp3" type="audio/mpeg">
+            Votre navigateur ne supporte pas la lecture audio.
+        </audio>
+
+        <p><em>Remarque : Ceci est un emplacement réservé pour une introduction audio.</em></p>
+    </section>
+
+
+    <section id="contact">
+        <h2>Contactez-moi</h2>
+
+        <form action="#" method="post">
+
+            <!-- Nom et prénom -->
+            <div>
+                <label for="name">Nom et prénom</label><br>
+                <input type="text" id="name" name="name" required>
+            </div>
+
+            <!-- Adresse email -->
+            <div>
+                <label for="email">Adresse email</label><br>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <!-- Sujet -->
+            <div>
+                <label for="subject">Sujet</label><br>
+                <select id="subject" name="subject">
+                    <option>Renseignements généraux</option>
+                    <option>Support technique</option>
+                    <option>Demande de devis</option>
+                    <option>Autre</option>
+                </select>
+            </div>
+
+            <!-- Message -->
+            <div>
+                <label for="message">Message</label><br>
+                <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <!-- Bouton -->
+            <button type="submit">Envoyer un message</button>
+
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2023 Mon Portfolio. Tous droits réservés.</p>
+
+        <p>
+            <a href="#">LinkedIn</a> &nbsp;
+            <a href="#">GitHub</a> &nbsp;
+            <a href="#">Gazouillement</a> &nbsp;
+            <a href="#">Instagram</a>
+        </p>
+
+        <p>
+            Courriel : bahcheick508@gmail.com |
+            Téléphone : +221 774825249
+        </p>
+    </footer>
+
+        
+</body>
+</html>
